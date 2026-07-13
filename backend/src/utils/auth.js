@@ -1,6 +1,6 @@
 import jwt from "jsonwebtoken";
 
-export const COOKIE_NAME = "techntap_token";
+export const COOKIE_NAME = "techcapital_token";
 
 export function signToken(user) {
   if (!process.env.JWT_SECRET) {

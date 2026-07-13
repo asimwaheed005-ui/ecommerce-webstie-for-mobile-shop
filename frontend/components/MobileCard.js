@@ -19,6 +19,7 @@ const fallback =
 export default function MobileCard({ mobile }) {
   const productHref = `/mobiles/${mobile.slug || mobile._id}`;
   const [showPayment, setShowPayment] = useState(false);
+  const [hoverDirection, setHoverDirection] = useState("right");
   const { user } = useAuth();
   const { addItem, items } = useCart();
   const inCart = items.some((item) => item._id === mobile._id);
@@ -34,6 +35,23 @@ export default function MobileCard({ mobile }) {
         ? "Already in cart"
         : "Add to cart";
 
+  function updateHoverDirection(event) {
+    const rect = event.currentTarget.getBoundingClientRect();
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+    const distances = {
+      top: y,
+      right: rect.width - x,
+      bottom: rect.height - y,
+      left: x,
+    };
+    const direction = Object.entries(distances).reduce((closest, current) =>
+      current[1] < closest[1] ? current : closest
+    )[0];
+
+    setHoverDirection(direction);
+  }
+
   return (
     <article className="card product-card group overflow-hidden">
       <PaymentInstructionsModal
@@ -43,11 +61,13 @@ export default function MobileCard({ mobile }) {
       <Link
         href={productHref}
         className="product-media relative block aspect-[4/3] overflow-hidden"
+        data-hover-dir={hoverDirection}
+        onPointerEnter={updateHoverDirection}
       >
         <img
           src={mobile.images[0] || fallback}
-          alt={`${mobile.name} available at TechNtap mobile shop in G-11 Islamabad`}
-          className="phone-image h-full w-full transition duration-500 group-hover:scale-105"
+          alt={`${mobile.name} available at TechCapital mobile shop in G-11 Islamabad`}
+          className="phone-image product-hover-image h-full w-full"
         />
         <div className="absolute left-3 top-3 flex flex-wrap gap-2">
           <span className={`badge ${soldOut ? "badge-danger" : ""}`}>
@@ -67,7 +87,7 @@ export default function MobileCard({ mobile }) {
         </div>
         <Link
           href={productHref}
-          className="text-xl font-bold hover:text-gold"
+          className="line-clamp-2 text-xl font-bold hover:text-gold"
         >
           {mobile.name}
         </Link>
@@ -76,7 +96,7 @@ export default function MobileCard({ mobile }) {
           {mobile.ptaStatus && mobile.ptaStatus !== "unknown" && <span className="rounded-full border border-gold/25 bg-gold/10 px-2.5 py-1 font-bold text-gold">{mobile.ptaStatus.replace("_", "-").toUpperCase()}</span>}
           {mobile.warranty && <span className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 muted">{mobile.warranty}</span>}
         </div>
-        <p className="mt-4 text-xl font-black">{formatPrice(mobile.price)}</p>
+        <p className="mt-4 text-2xl font-black">{formatPrice(mobile.price)}</p>
 
         <div className="mt-5 grid gap-2 sm:grid-cols-2">
           <Link

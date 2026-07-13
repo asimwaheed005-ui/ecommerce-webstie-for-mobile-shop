@@ -1,0 +1,68 @@
+[33mcommit d1d6561c1fb696b028bac80e50f93e1dfa6050df[m
+Author: asim waheed <asimwaheed856@gmail.com>
+Date:   Mon Jul 13 11:53:56 2026 +0500
+
+    Initial commit
+
+ backend/.env.example                               |    6 [32m+[m
+ backend/package-lock.json                          | 1396 [32m+++++[m
+ backend/package.json                               |   21 [32m+[m
+ backend/src/config/db.js                           |   18 [32m+[m
+ backend/src/data/seedMobiles.js                    |  139 [32m+[m
+ backend/src/middleware/auth.js                     |   30 [32m+[m
+ backend/src/middleware/errors.js                   |   29 [32m+[m
+ backend/src/models/Mobile.js                       |   50 [32m+[m
+ backend/src/models/Order.js                        |   57 [32m+[m
+ backend/src/models/User.js                         |   32 [32m+[m
+ backend/src/routes/authRoutes.js                   |   91 [32m+[m
+ backend/src/routes/mobileRoutes.js                 |  264 [32m+[m
+ backend/src/routes/orderRoutes.js                  |  202 [32m+[m
+ backend/src/routes/uploadRoutes.js                 |   53 [32m+[m
+ backend/src/server.js                              |  105 [32m+[m
+ backend/src/utils/auth.js                          |   34 [32m+[m
+ backend/uploads/.gitkeep                           |    1 [32m+[m
+ backend/uploads/images/1781867066092-iphone-16.png |  Bin [31m0[m -> [32m98550[m bytes
+ backend/uploads/images/1781867110621-iphone-15.png |  Bin [31m0[m -> [32m120254[m bytes
+ backend/uploads/images/1781867139571-15-pro.png    |  Bin [31m0[m -> [32m116987[m bytes
+ frontend/.env.example                              |    2 [32m+[m
+ frontend/app/about/page.js                         |   27 [32m+[m
+ frontend/app/account/page.js                       |  174 [32m+[m
+ frontend/app/admin/accounts/page.js                |  348 [32m++[m
+ frontend/app/admin/login/page.js                   |    5 [32m+[m
+ frontend/app/admin/mobiles/[id]/edit/page.js       |   33 [32m+[m
+ frontend/app/admin/mobiles/new/page.js             |   15 [32m+[m
+ frontend/app/admin/page.js                         |  408 [32m++[m
+ frontend/app/cart/page.js                          |  158 [32m+[m
+ frontend/app/contact/page.js                       |   44 [32m+[m
+ frontend/app/globals.css                           |  193 [32m+[m
+ frontend/app/layout.js                             |   70 [32m+[m
+ frontend/app/login/page.js                         |   13 [32m+[m
+ frontend/app/mobiles/[id]/page.js                  |   53 [32m+[m
+ frontend/app/mobiles/page.js                       |   19 [32m+[m
+ frontend/app/page.js                               |   98 [32m+[m
+ frontend/app/register/page.js                      |   13 [32m+[m
+ frontend/app/robots.js                             |   11 [32m+[m
+ frontend/app/sitemap.js                            |   38 [32m+[m
+ frontend/components/AdminGuard.js                  |   19 [32m+[m
+ frontend/components/AuthForm.js                    |  107 [32m+[m
+ frontend/components/FloatingWhatsApp.js            |   17 [32m+[m
+ frontend/components/Footer.js                      |   68 [32m+[m
+ frontend/components/Header.js                      |  102 [32m+[m
+ frontend/components/MobileCard.js                  |  112 [32m+[m
+ frontend/components/MobileDetailsClient.js         |  128 [32m+[m
+ frontend/components/MobileForm.js                  |  197 [32m+[m
+ frontend/components/MobilesCatalog.js              |   91 [32m+[m
+ frontend/components/PaymentInstructionsModal.js    |   52 [32m+[m
+ frontend/components/Providers.js                   |   12 [32m+[m
+ frontend/context/AuthContext.js                    |   33 [32m+[m
+ frontend/context/CartContext.js                    |   54 [32m+[m
+ frontend/eslint.config.mjs                         |   20 [32m+[m
+ frontend/jsconfig.json                             |    7 [32m+[m
+ frontend/lib/api.js                                |   98 [32m+[m
+ frontend/lib/mobileSpecs.js                        |   58 [32m+[m
+ frontend/lib/site.js                               |   30 [32m+[m
+ frontend/next.config.mjs                           |   17 [32m+[m
+ frontend/package-lock.json                         | 6130 [32m++++++++++++++++++++[m
+ frontend/package.json                              |   27 [32m+[m
+ frontend/postcss.config.mjs                        |    7 [32m+[m
+ 61 files changed, 11636 insertions(+)

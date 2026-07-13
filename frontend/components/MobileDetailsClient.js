@@ -47,7 +47,7 @@ export default function MobileDetailsClient({ id }) {
       name: mobile.brand,
     },
     image: mobile.images?.length ? mobile.images : [fallback],
-    description: `${mobile.name} ${mobileSpecText(mobile)} available from TechNtap Mobile Shop in G-11 Islamabad.`,
+    description: `${mobile.name} ${mobileSpecText(mobile)} available from TechCapital Mobile Shop in G-11 Islamabad.`,
     sku: mobile.slug || mobile._id,
     url: productUrl,
     offers: {
@@ -83,7 +83,7 @@ export default function MobileDetailsClient({ id }) {
         onClose={() => setShowPayment(false)}
       />
       <div>
-        <div className="card overflow-hidden"><img src={selected} alt={`${mobile.name} at TechNtap G-11 Islamabad`} className="phone-image aspect-square w-full" /></div>
+        <div className="card overflow-hidden"><img src={selected} alt={`${mobile.name} at TechCapital G-11 Islamabad`} className="phone-image aspect-square w-full" /></div>
         {mobile.images.length > 1 && <div className="mt-3 flex gap-3 overflow-auto">{mobile.images.map((image, index) => <button key={image} onClick={() => setSelected(image)} className="size-20 shrink-0 overflow-hidden rounded-xl border border-white/10 bg-black/30"><img src={image} alt={`${mobile.name} product photo ${index + 1}`} className="phone-image h-full w-full" /></button>)}</div>}
       </div>
       <div className="lg:py-8">

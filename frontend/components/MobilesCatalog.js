@@ -52,10 +52,10 @@ export default function MobilesCatalog() {
   return (
     <div className="shell py-14">
       <p className="eyebrow">Our inventory</p>
-      <h1 className="section-title mt-2">Find your mobile in G-11 Islamabad</h1>
+      <h1 className="section-title mt-2">Available mobiles in G-11 Islamabad</h1>
       <p className="mt-4 max-w-2xl muted">
-        Search iPhone prices, Samsung Galaxy models, and used mobiles available
-        at TechNtap Islamabad.
+        Compare current iPhone, Samsung Galaxy, new, open-box, and used mobiles
+        listed by TechCapital Islamabad.
       </p>
       <div className="card mt-8 grid gap-3 p-4 md:grid-cols-4">
         <label className="search-control md:col-span-2">
@@ -77,9 +77,9 @@ export default function MobilesCatalog() {
           <option value="newest">Newest</option><option value="price_desc">Price High to Low</option><option value="price_asc">Price Low to High</option><option value="name">Name</option>
         </select>
       </div>
-      <div className="mt-6 flex items-center justify-between">
+      <div className="mt-6 flex items-center justify-between gap-4">
         <p className="muted">{loading ? "Loading..." : `${mobiles.length} mobile${mobiles.length === 1 ? "" : "s"} found`}</p>
-        <button className="text-sm font-bold text-gold" onClick={() => setFilters({ search: "", brand: "", condition: "", status: "", minPrice: "", maxPrice: "", sort: "newest" })}>Reset filters</button>
+        <button className="rounded-md border border-white/10 px-3 py-2 text-sm font-bold text-gold hover:border-gold/50 hover:bg-gold/10" onClick={() => setFilters({ search: "", brand: "", condition: "", status: "", minPrice: "", maxPrice: "", sort: "newest" })}>Reset filters</button>
       </div>
       {!loading && mobiles.length === 0 ? (
         <div className="card mt-8 py-20 text-center muted">No mobiles match those filters.</div>

@@ -179,7 +179,7 @@ export default function AdminAccountsPage() {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = "techntap-accounts-sheet.csv";
+    link.download = "techcapital-accounts-sheet.csv";
     link.click();
     URL.revokeObjectURL(url);
   }

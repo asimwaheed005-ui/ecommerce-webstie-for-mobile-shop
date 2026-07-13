@@ -24,7 +24,7 @@ export async function generateMetadata({ params }) {
   if (!mobile) {
     return {
       title: "Mobile Details",
-      description: "View mobile details and contact TechNtap in G-11 Islamabad.",
+      description: "View mobile details and contact TechCapital in G-11 Islamabad.",
       alternates: {
         canonical: `/mobiles/${id}`,
       },
@@ -34,12 +34,12 @@ export async function generateMetadata({ params }) {
   const slug = mobile.slug || mobile._id;
   return {
     title: `${mobile.name} Price in Islamabad`,
-    description: `${mobile.name} ${mobileSpecText(mobile)} price and availability at TechNtap Mobile Shop in G-11 Markaz Islamabad.`,
+    description: `${mobile.name} ${mobileSpecText(mobile)} price and availability at TechCapital Mobile Shop in G-11 Markaz Islamabad.`,
     alternates: {
       canonical: absoluteUrl(`/mobiles/${slug}`),
     },
     openGraph: {
-      title: `${mobile.name} at TechNtap Islamabad`,
+      title: `${mobile.name} at TechCapital Islamabad`,
       description: `${mobile.brand} ${mobile.storage} mobile available in G-11 Islamabad.`,
       url: absoluteUrl(`/mobiles/${slug}`),
       images: mobile.images?.length ? mobile.images : undefined,

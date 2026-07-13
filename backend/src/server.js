@@ -74,7 +74,7 @@ async function syncAdmin() {
   await User.findOneAndUpdate(
     { role: "admin" },
     {
-      name: "TechNtap Admin",
+      name: "TechCapital Admin",
       phone,
       password: hashedPassword,
       role: "admin",

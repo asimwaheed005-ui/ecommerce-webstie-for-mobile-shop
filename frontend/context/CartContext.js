@@ -3,7 +3,7 @@
 import { createContext, useContext, useEffect, useState } from "react";
 
 const CartContext = createContext(null);
-const CART_KEY = "techntap-cart";
+const CART_KEY = "techcapital-cart";
 const LEGACY_CART_KEY = "mamu-cart";
 
 export function CartProvider({ children }) {

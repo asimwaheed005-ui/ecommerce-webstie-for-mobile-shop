@@ -32,12 +32,12 @@ export default function Header() {
     <header className="brand-glass sticky top-0 z-50 border-b border-white/10 backdrop-blur">
       <div className="shell flex min-h-[4.5rem] items-center justify-between gap-4 py-3">
         <Link href="/" className="flex items-center gap-3 font-black tracking-tight">
-          <span className="brand-mark grid size-10 place-items-center rounded-lg bg-gold text-black">
+          <span className="brand-mark grid size-10 place-items-center rounded-md bg-gold text-black">
             <Smartphone size={22} />
           </span>
           <span className="grid leading-tight">
-            <span className="text-lg">Tech<span className="text-gold">Ntap</span></span>
-            <span className="hidden text-[.65rem] font-bold uppercase tracking-[.18em] text-zinc-400 sm:block">Best Mobile Deals</span>
+            <span className="text-lg">Tech<span className="text-gold">Capital</span></span>
+            <span className="hidden text-[.65rem] font-bold uppercase tracking-[.16em] text-zinc-400 sm:block">Mobile Shop Islamabad</span>
           </span>
         </Link>
 
@@ -60,7 +60,7 @@ export default function Header() {
               aria-label="Search mobiles"
             />
           </form>
-          <Link href="/cart" className="relative rounded-lg border border-white/15 p-2.5" aria-label="Cart">
+          <Link href="/cart" className="relative rounded-md border border-white/15 p-2.5 hover:border-gold/50 hover:text-gold" aria-label="Cart">
             <ShoppingBag size={20} />
             {items.length > 0 && <span className="cart-count">{items.length}</span>}
           </Link>
@@ -89,12 +89,12 @@ export default function Header() {
             />
           </form>
           {links.map(([label, href]) => (
-            <Link key={href} href={href} onClick={() => setOpen(false)}>{label}</Link>
+            <Link key={href} href={href} className="nav-link py-1" onClick={() => setOpen(false)}>{label}</Link>
           ))}
-          {user?.role === "admin" && <Link href="/admin" onClick={() => setOpen(false)}>Dashboard</Link>}
-          {user?.role === "customer" && <Link href="/account" onClick={() => setOpen(false)}>Dashboard</Link>}
-          <Link href="/cart" onClick={() => setOpen(false)}>Cart ({items.length})</Link>
-          {user ? <button className="text-left" onClick={logout}>Logout</button> : <Link href="/login">Login</Link>}
+          {user?.role === "admin" && <Link href="/admin" className="nav-link py-1" onClick={() => setOpen(false)}>Dashboard</Link>}
+          {user?.role === "customer" && <Link href="/account" className="nav-link py-1" onClick={() => setOpen(false)}>Dashboard</Link>}
+          <Link href="/cart" className="nav-link py-1" onClick={() => setOpen(false)}>Cart ({items.length})</Link>
+          {user ? <button className="nav-link text-left" onClick={logout}>Logout</button> : <Link href="/login" className="nav-link py-1">Login</Link>}
         </div>
       )}
     </header>

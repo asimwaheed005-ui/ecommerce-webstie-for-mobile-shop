@@ -8,8 +8,8 @@ import { absoluteUrl, siteConfig } from "@/lib/site";
 export const metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "TechNtap Mobile Shop G-11 Islamabad | iPhone & Samsung Prices",
-    template: "%s | TechNtap Islamabad",
+    default: "TechCapital Mobile Shop G-11 Islamabad | iPhone & Samsung Prices",
+    template: "%s | TechCapital Islamabad",
   },
   description: siteConfig.description,
   keywords: siteConfig.keywords,
@@ -17,7 +17,7 @@ export const metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "TechNtap Mobile Shop G-11 Islamabad",
+    title: "TechCapital Mobile Shop G-11 Islamabad",
     description: siteConfig.description,
     url: siteConfig.url,
     siteName: siteConfig.name,
@@ -43,7 +43,7 @@ export default function RootLayout({ children }) {
     image: absoluteUrl("/icon.png"),
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Silver City Plaza, near Faisal Cloth, G-11 Markaz",
+      streetAddress: "Silver City Plaza, near Faisal Bank, G-11 Markaz",
       addressLocality: "Islamabad",
       addressCountry: "PK",
     },

@@ -27,7 +27,7 @@ export default function PaymentInstructionsModal({ mobile, onClose }) {
         </div>
         <div className="p-5">
           <p className="text-sm muted">
-            Choose your payment option in cart. TechNtap confirms final availability,
+            Choose your payment option in cart. TechCapital confirms final availability,
             price, and payment receipt on WhatsApp before completing the order.
           </p>
           <div className="mt-4 grid gap-2">

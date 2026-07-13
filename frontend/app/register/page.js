@@ -2,7 +2,7 @@ import AuthForm from "@/components/AuthForm";
 
 export const metadata = {
   title: "Create Customer Account",
-  description: "Create a TechNtap customer account to add mobiles to cart and contact the shop on WhatsApp.",
+  description: "Create a TechCapital customer account to add mobiles to cart and contact the shop on WhatsApp.",
   alternates: {
     canonical: "/register",
   },

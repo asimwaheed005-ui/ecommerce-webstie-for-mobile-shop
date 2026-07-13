@@ -92,7 +92,7 @@ export default function CartPage() {
                   <p className="mt-1 muted">Shop confirms stock and pickup/payment.</p>
                 </div>
               </div>
-              <p className="mt-4 muted">TechNtap will confirm availability, price, and payment details before final delivery or pickup.</p>
+              <p className="mt-4 muted">TechCapital will confirm availability, price, and payment details before final delivery or pickup.</p>
               {error && <p className="mt-4 rounded-xl bg-red-500/10 p-3 text-sm text-red-300">{error}</p>}
               <div className="mt-5 flex flex-wrap gap-3">
                 {orderResult.status === "whatsapp_pending" && (
@@ -145,7 +145,7 @@ export default function CartPage() {
                 <p className="mt-2 muted">{selectedPayment.instructions}</p>
               </div>
             )}
-            <p className="mt-4 text-sm muted">Final availability and price are confirmed by TechNtap on WhatsApp.</p>
+            <p className="mt-4 text-sm muted">Final availability and price are confirmed by TechCapital on WhatsApp.</p>
             {error && <p className="mt-4 rounded-xl bg-red-500/10 p-3 text-sm text-red-300">{error}</p>}
             <button onClick={placeOrder} disabled={submitting} className="btn-primary mt-5 w-full"><PackageCheck size={19} /> {submitting ? "Placing order..." : "Place Order"}</button>
             <p className="mt-3 text-center text-xs muted">This saves your order first. WhatsApp is shown after confirmation.</p>

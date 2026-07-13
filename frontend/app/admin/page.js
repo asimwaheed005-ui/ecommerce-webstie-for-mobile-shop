@@ -156,7 +156,7 @@ export default function AdminDashboard() {
                 <ShieldCheck size={16} /> Admin Command Center
               </div>
               <h1 className="mt-5 text-4xl font-black tracking-tight sm:text-6xl">
-                TechNtap operations dashboard
+                TechCapital operations dashboard
               </h1>
               <p className="mt-4 max-w-2xl muted">
                 Monitor inventory, order requests, stock status, and quick actions from one professional control room.

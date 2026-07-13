@@ -1,6 +1,6 @@
-# TechNtap
+# TechCapital
 
-Full-stack mobile shop website for TechNtap, G-11 Markaz, Islamabad.
+Full-stack mobile shop website for TechCapital, G-11 Markaz, Islamabad.
 
 ## Stack
 
